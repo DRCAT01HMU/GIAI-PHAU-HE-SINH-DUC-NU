@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infographic Tĩnh: Giải phẫu Hệ Sinh dục Nữ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: #f0f4f8;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            margin-left: auto;
+            margin-right: auto;
+            max-width: 500px;
+            height: 300px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .card {
+            background-color: white;
+            border-radius: 16px;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.07), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 24px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #e5e7eb;
+            display: flex;
+            flex-direction: column;
+        }
+        .card-content {
+            flex-grow: 1;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(38, 50, 56, 0.1), 0 10px 10px -5px rgba(38, 50, 56, 0.08);
+        }
+        h1, h2, h3 {
+            font-weight: 800;
+        }
+        .text-teal { color: #00A6A6; }
+        .bg-teal { background-color: #00A6A6; }
+        .border-teal { border-color: #00A6A6; }
+        .text-purple { color: #772D8B; }
+        .bg-purple { background-color: #772D8B; }
+        .border-purple { border-color: #772D8B; }
+        .text-orange { color: #F28F3B; }
+        .bg-orange { background-color: #F28F3B; }
+        .border-orange { border-color: #F28F3B; }
+        .text-coral { color: #F26A4B; }
+        .bg-coral { background-color: #F26A4B; }
+        .border-coral { border-color: #F26A4B; }
+        .text-dark-orange { color: #C84C09; }
+        .bg-dark-orange { background-color: #C84C09; }
+        .stat-card {
+            border-left: 6px solid #00A6A6;
+            background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+        }
+        .section-bg {
+            background-color: #e6f7f7;
+            padding: 40px 0;
+            margin-bottom: 40px;
+            border-radius: 20px;
+        }
+        .teamdrcat-logo {
+            font-weight: 800;
+            background: linear-gradient(45deg, #772D8B, #00A6A6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .static-content {
+            margin-top: 24px;
+            padding: 16px;
+            background-color: #f8fafc;
+            border-left: 4px solid #772D8B;
+            border-radius: 8px;
+        }
+        .quiz-question {
+            margin-bottom: 16px;
+        }
+        .quiz-explanation {
+            font-style: italic;
+            color: #555;
+            background-color: #f0f4f8;
+            padding: 8px;
+            border-radius: 4px;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-16">
+            <h1 class="text-5xl md:text-6xl font-extrabold text-purple mb-3">Giải phẫu Hệ Sinh dục Nữ</h1>
+            <p class="text-xl text-gray-600">Hướng dẫn trực quan Toàn diện: Cấu trúc, Chức năng & Liên quan Lâm sàng</p>
+        </header>
+
+        <main>
+            <section id="overview" class="mb-16">
+                <h2 class="text-3xl text-teal mb-8 text-center">Tổng quan & Các phương tiện Cố định Tử cung</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                    <div class="card">
+                        <div class="card-content">
+                            <h3 class="text-2xl text-purple mb-4">Tư thế Bình thường</h3>
+                            <p class="mb-4">Ở đa số phụ nữ, tử cung có tư thế <span class="font-bold text-orange">ngả trước</span> và <span class="font-bold text-orange">gấp trước</span>. Tư thế này giúp trọng lực tử cung đè lên bàng quang, giảm áp lực xuống sàn chậu và ngăn ngừa sa tử cung.</p>
+                            <div class="text-center">
+                                <p class="text-4xl font-bold text-teal">~90° & 120°</p>
+                                <p class="text-sm text-gray-500">Góc ngả trước & gấp trước</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-content">
+                            <h3 class="text-2xl text-purple mb-4">Hệ thống Nâng đỡ Tử cung</h3>
+                            <p class="mb-4">Tử cung được giữ vững trong chậu hông nhờ một hệ thống phức tạp gồm các dây chằng và cơ sàn chậu.</p>
+                            <div class="space-y-3">
+                                <div class="flex items-start p-2 bg-gray-50 rounded-lg"><span class="font-bold text-teal mr-4 flex-shrink-0">Dây chằng rộng:</span><span>Nếp phúc mạc lớn, che phủ và giới hạn sự di chuyển.</span></div>
+                                <div class="flex items-start p-2 bg-gray-50 rounded-lg"><span class="font-bold text-orange mr-4 flex-shrink-0">Dây chằng tròn:</span><span>Giữ tử cung ở tư thế ngả trước.</span></div>
+                                <div class="flex items-start p-2 bg-gray-50 rounded-lg"><span class="font-bold text-coral mr-4 flex-shrink-0">Dây chằng tử cung-cùng:</span><span>Giữ cổ tử cung không bị kéo ra trước.</span></div>
+                                <div class="flex items-start p-2 bg-gray-50 rounded-lg"><span class="font-bold text-purple mr-4 flex-shrink-0">Dây chằng ngang cổ tử cung:</span><span class="font-extrabold">Nâng đỡ chính, ngăn sa tử cung.</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <div class="section-bg">
+                <section id="internal-organs" class="container mx-auto px-4">
+                    <h2 class="text-3xl text-teal mb-8 text-center">Các Cơ quan Sinh dục Trong: Hành trình của Sự sống</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+                        
+                        <div class="card lg:col-span-1">
+                            <div class="card-content">
+                                <h3 class="text-2xl text-purple mb-4">Buồng trứng: Nguồn gốc</h3>
+                                <p class="mb-4">Tuyến sinh dục kép, vừa ngoại tiết (sản sinh noãn) vừa nội tiết (bài tiết estrogen & progesterone), điều hòa chu kỳ sinh sản.</p>
+                                <div class="chart-container"><canvas id="ovaryFunctionChart"></canvas></div>
+                            </div>
+                        </div>
+
+                        <div class="card lg:col-span-2">
+                            <div class="card-content">
+                                <h3 class="text-2xl text-purple mb-4">Mạch máu & Bạch huyết</h3>
+                                <p class="mb-4">Hiểu rõ đường đi của mạch máu và bạch huyết là chìa khóa trong phẫu thuật và tiên lượng ung thư phụ khoa.</p>
+                                <div class="overflow-x-auto"><table class="w-full text-left border-collapse"><thead><tr><th class="border-b-2 p-2 bg-gray-100 text-purple">Cơ quan</th><th class="border-b-2 p-2 bg-gray-100 text-purple">Động mạch chính</th><th class="border-b-2 p-2 bg-gray-100 text-purple">Hạch bạch huyết chính</th></tr></thead><tbody><tr class="hover:bg-gray-50"><td class="border-b p-2 font-semibold">Buồng trứng</td><td class="border-b p-2">ĐM buồng trứng (từ ĐM chủ bụng)</td><td class="border-b p-2">Hạch cạnh ĐM chủ bụng</td></tr><tr class="hover:bg-gray-50"><td class="border-b p-2 font-semibold">Thân & Đáy Tử cung</td><td class="border-b p-2">ĐM tử cung (từ ĐM chậu trong)</td><td class="border-b p-2">Hạch chậu trong/ngoài, hạch bịt</td></tr><tr class="hover:bg-gray-50"><td class="border-b p-2 font-semibold">Âm đạo (1/3 dưới)</td><td class="border-b p-2">ĐM thẹn trong</td><td class="border-b p-2">Hạch bẹn nông</td></tr></tbody></table></div>
+                            </div>
+                        </div>
+
+                        <div class="card lg:col-span-3">
+                            <div class="card-content">
+                                <h3 class="text-2xl text-orange mb-4 text-center">Liên quan Lâm sàng Trọng yếu: "Nước chảy dưới cầu"</h3>
+                                <p class="text-center mb-6">Mối liên quan giải phẫu nguy hiểm nhất trong phẫu thuật phụ khoa. Việc xác định chính xác vị trí niệu quản so với động mạch tử cung là bắt buộc để tránh tổn thương.</p>
+                                <div class="relative w-full p-6 bg-gray-50 rounded-lg flex flex-col items-center"><div class="relative w-full max-w-lg h-24"><div class="absolute top-1/2 left-0 w-full h-2 bg-blue-300 rounded-full transform -translate-y-1/2 shadow-inner"><div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-blue-800 font-bold text-lg">💧 NIỆU QUẢN (Nước)</div></div><div class="absolute top-1/2 left-1/4 w-1/2 h-10 bg-red-500 rounded-lg transform -translate-y-12 -rotate-6 shadow-2xl border-2 border-red-600"><div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white font-extrabold text-xl tracking-wider">🌉 ĐM TỬ CUNG (Cầu)</div></div></div><p class="mt-6 font-extrabold text-2xl text-dark-orange">Quy tắc: Động mạch tử cung bắt chéo PHÍA TRƯỚC niệu quản.</p></div>
+                            </div>
+                            <div class="static-content">
+                                <h4 class="text-xl font-bold text-purple mb-2">Phân tích Lâm sàng: "Nước chảy dưới cầu"</h4>
+                                <p class="mb-2"><strong class="text-purple">Ý nghĩa lâm sàng:</strong> Mối liên quan giải phẫu giữa niệu quản ("nước") và động mạch tử cung ("cầu") là một trong những điểm mấu chốt và nguy hiểm nhất trong phẫu thuật cắt tử cung. Việc không nhận diện được mối liên quan này có thể dẫn đến tổn thương niệu quản, một biến chứng nghiêm trọng.</p>
+                                <p class="mb-2"><strong class="text-purple">Nguy cơ tổn thương:</strong> Niệu quản có thể bị kẹp, thắt, cắt hoặc bị tổn thương do nhiệt trong quá trình phẫu thuật viên cố gắng kẹp và thắt động mạch tử cung để kiểm soát chảy máu. Nguy cơ tăng cao trong các trường hợp u xơ tử cung lớn, lạc nội mạc tử cung hoặc viêm dính vùng chậu làm thay đổi giải phẫu bình thường.</p>
+                                <p class="mb-2"><strong class="text-purple">Kỹ thuật phòng ngừa:</strong> Phẫu thuật viên phải chủ động bóc tách và xác định rõ đường đi của niệu quản trước khi kẹp bất kỳ mạch máu nào. Kỹ thuật "bộc lộ" niệu quản và kẹp động mạch tử cung càng sát tử cung càng tốt là các biện pháp phòng ngừa hiệu quả.</p>
+                                <p><strong class="text-purple">Hậu quả:</strong> Tổn thương niệu quản không được phát hiện có thể dẫn đến rò nước tiểu vào ổ bụng, viêm phúc mạc, áp xe, mất chức năng thận và cần phải phẫu thuật lại để tạo hình niệu quản.</p>
+                            </div>
+                        </div>
+
+                         <div class="card md:col-span-1">
+                            <div class="card-content">
+                                <h3 class="text-2xl text-purple mb-4">Vòi tử cung: Nơi thụ tinh</h3>
+                                <p class="mb-4">Viêm nhiễm vòi tử cung có thể làm tổn thương các tế bào lông, cản trở phôi di chuyển và gây ra chửa ngoài tử cung, một cấp cứu sản khoa.</p>
+                                <div class="chart-container"><canvas id="ectopicPregnancyChart"></canvas></div>
+                            </div>
+                        </div>
+
+                        <div class="card md:col-span-1">
+                            <div class="card-content">
+                                <h3 class="text-2xl text-purple mb-4">Các lớp thành Tử cung</h3>
+                                <div class="space-y-2 mt-4">
+                                    <div class="p-3 rounded-lg border-l-4 border-purple bg-purple/10"><strong>Nội mạc (Endometrium):</strong> Lớp niêm mạc, biến đổi theo chu kỳ kinh nguyệt, nơi phôi làm tổ.</div>
+                                    <div class="p-3 rounded-lg border-l-4 border-coral bg-coral/10"><strong>Cơ tử cung (Myometrium):</strong> Lớp cơ dày, co bóp mạnh khi chuyển dạ.</div>
+                                    <div class="p-3 rounded-lg border-l-4 border-teal bg-teal/10"><strong>Thanh mạc (Perimetrium):</strong> Lớp phúc mạc bao bọc bên ngoài.</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="card md:col-span-1">
+                            <div class="card-content">
+                                <h3 class="text-2xl text-purple mb-4">Cổ tử cung & Âm đạo</h3>
+                                <p class="mb-4">Vùng chuyển tiếp ở cổ tử cung là nơi giao thoa biểu mô, nhạy cảm với HPV. Dẫn lưu bạch huyết âm đạo thay đổi theo vị trí.</p>
+                                 <div class="chart-container"><canvas id="vaginalDrainageChart"></canvas></div>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="static-content mt-8">
+                        <h4 class="text-xl font-bold text-purple mb-4">Câu hỏi ôn tập: Cơ quan sinh dục trong</h4>
+                        <div class="quiz-question">
+                            <p><strong>1. Động mạch buồng trứng có nguyên ủy từ đâu và bạch huyết của buồng trứng chủ yếu đổ về đâu?</strong></p>
+                            <p>A. ĐM chậu trong; Hạch bẹn nông</p>
+                            <p>B. ĐM tử cung; Hạch bịt</p>
+                            <p class="text-teal font-bold">C. ĐM chủ bụng; Hạch cạnh ĐM chủ bụng</p>
+                            <p>D. ĐM thẹn trong; Hạch chậu ngoài</p>
+                            <div class="quiz-explanation"><strong>Giải thích:</strong> Do nguồn gốc phôi thai học cao (gần thận), động mạch buồng trứng tách trực tiếp từ động mạch chủ bụng, và bạch huyết của nó cũng đi theo mạch máu để đổ về các hạch cạnh động mạch chủ bụng.</div>
+                        </div>
+                        <div class="quiz-question">
+                            <p><strong>2. Trong phẫu thuật cắt tử cung, mối liên quan giải phẫu "nước chảy dưới cầu" mô tả động mạch tử cung bắt chéo phía TRƯỚC cấu trúc nào?</strong></p>
+                            <p>A. Dây chằng tròn</p>
+                            <p class="text-teal font-bold">B. Niệu quản</p>
+                            <p>C. Trực tràng</p>
+                            <p>D. Tĩnh mạch chậu trong</p>
+                            <div class="quiz-explanation"><strong>Giải thích:</strong> Đây là mối liên quan giải phẫu kinh điển và nguy hiểm. Động mạch tử cung ("cầu") bắt chéo phía trước niệu quản ("nước"), khiến niệu quản có nguy cơ bị tổn thương khi kẹp động mạch tử cung.</div>
+                        </div>
+                        <div class="quiz-question">
+                            <p><strong>3. Ung thư ở 1/3 dưới âm đạo có khả năng di căn đầu tiên đến nhóm hạch nào do có chung đường dẫn lưu bạch huyết với âm hộ?</strong></p>
+                            <p>A. Hạch chậu trong</p>
+                            <p>B. Hạch cạnh ĐM chủ</p>
+                            <p>C. Hạch bịt</p>
+                            <p class="text-teal font-bold">D. Hạch bẹn nông</p>
+                            <div class="quiz-explanation"><strong>Giải thích:</strong> Dẫn lưu bạch huyết của âm đạo được chia vùng. 1/3 dưới âm đạo và âm hộ có chung đường dẫn lưu về các hạch bẹn nông. Trong khi đó, các phần trên của âm đạo dẫn lưu về các hạch trong chậu hông.</div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            
+            <section id="breast" class="mb-16">
+                <h2 class="text-3xl text-teal mb-8 text-center">Tuyến Vú: Giải phẫu và Tầm soát Ung thư</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                    <div class="card">
+                        <div class="card-content">
+                            <h3 class="text-2xl text-orange mb-4">Dẫn lưu Bạch huyết</h3>
+                            <p class="mb-4">Khoảng 75% bạch huyết của vú được dẫn lưu về các hạch vùng nách. Đây là lý do việc kiểm tra hạch nách là bắt buộc trong chẩn đoán và xác định giai đoạn ung thư vú.</p>
+                            <div class="chart-container"><canvas id="breastLymphChart"></canvas></div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-content">
+                            <h3 class="text-2xl text-orange mb-4">Dấu hiệu "Lõm da"</h3>
+                            <p class="mb-4">Các dây chằng Cooper nâng đỡ cấu trúc vú. Khi khối u ác tính xâm lấn, nó sẽ co kéo các dây chằng này, gây ra hiện tượng lõm da hoặc co kéo da.</p>
+                            <div class="relative w-full p-6 bg-gray-50 rounded-lg flex flex-col items-center h-full justify-center"><div class="w-full h-1 bg-gray-400"></div><p class="text-sm font-semibold mt-1">Da</p><div class="h-16 w-0.5 bg-gray-500 my-2 relative"><div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-red-600 rounded-full"></div><p class="absolute -right-2 top-1/2 transform -translate-y-1/2 rotate-90 whitespace-nowrap text-xs">Dây chằng Cooper</p></div><div class="w-12 h-6 bg-dark-orange rounded-md"><p class="text-white text-center text-xs leading-6">U</p></div><p class="text-sm font-semibold mt-1">Mô vú</p><p class="mt-4 text-center text-sm text-dark-orange font-bold">U xâm lấn → Co kéo dây chằng → Lõm da</p></div>
+                        </div>
+                        <div class="static-content">
+                            <h4 class="text-xl font-bold text-purple mb-2">Phân tích Case Study: Dấu hiệu "Lõm da"</h4>
+                            <p class="mb-2"><strong class="text-purple">Bệnh cảnh:</strong> Bệnh nhân nữ, 58 tuổi, đến khám vì tự sờ thấy một khối ở vú phải và nhận thấy da trên khối u bị lõm vào như "lúm đồng tiền" khi giơ tay lên.</p>
+                            <p class="mb-2"><strong class="text-purple">Giải thích giải phẫu:</strong> Dấu hiệu lõm da (skin dimpling) là do khối u ác tính xâm lấn vào các dây chằng treo vú (dây chằng Cooper). Các dây chằng này là những dải mô sợi chạy từ mạc cơ ngực lớn ra da, có vai trò nâng đỡ vú. Khi bị khối u xâm lấn, chúng bị co kéo, kéo theo da vào bên trong.</p>
+                            <p><strong class="text-purple">Ý nghĩa và hướng xử trí:</strong> Đây là một dấu hiệu nghi ngờ cao ung thư vú xâm lấn. Các bước tiếp theo bao gồm: Khám lâm sàng chi tiết cả hai vú và hạch nách, chụp nhũ ảnh (mammography) và siêu âm vú để đánh giá đặc điểm khối u, và cuối cùng là sinh thiết lõi (core biopsy) để có chẩn đoán mô bệnh học.</p>
+                        </div>
+                    </div>
+                </div>
+                 <div class="static-content mt-8">
+                    <h4 class="text-xl font-bold text-purple mb-4">Câu hỏi ôn tập: Tuyến vú</h4>
+                    <div class="quiz-question">
+                        <p><strong>1. Khoảng 75% bạch huyết của vú được dẫn lưu về nhóm hạch nào, khiến chúng trở thành vị trí quan trọng nhất cần đánh giá trong ung thư vú?</strong></p>
+                        <p>A. Hạch trên đòn</p>
+                        <p>B. Hạch ngực trong</p>
+                        <p class="text-teal font-bold">C. Hạch nách</p>
+                        <p>D. Hạch gian sườn</p>
+                        <div class="quiz-explanation"><strong>Giải thích:</strong> Đường dẫn lưu bạch huyết chính của vú (khoảng 75%) là về các hạch nách cùng bên. Đây là con đường di căn phổ biến nhất của ung thư vú.</div>
+                    </div>
+                    <div class="quiz-question">
+                        <p><strong>2. Dấu hiệu da vú sần sùi, dày lên giống vỏ cam (peau d'orange) là do sự tắc nghẽn của cấu trúc nào bởi tế bào ung thư?</strong></p>
+                        <p>A. Các ống dẫn sữa</p>
+                        <p>B. Các tĩnh mạch dưới da</p>
+                        <p>C. Các dây chằng Cooper</p>
+                        <p class="text-teal font-bold">D. Các mạch bạch huyết dưới da</p>
+                        <div class="quiz-explanation"><strong>Giải thích:</strong> Khi các tế bào ung thư lan rộng và làm tắc nghẽn các mạch bạch huyết nông dưới da, dịch bạch huyết sẽ bị ứ lại, gây phù nề da. Các lỗ chân lông bị kéo xuống sâu hơn, tạo ra hình ảnh sần sùi giống vỏ cam.</div>
+                    </div>
+                    <div class="quiz-question">
+                        <p><strong>3. Dây chằng Cooper có chức năng chính là gì?</strong></p>
+                        <p class="text-teal font-bold">A. Nâng đỡ và định hình cấu trúc tuyến vú</p>
+                        <p>B. Dẫn sữa từ thùy tuyến ra núm vú</p>
+                        <p>C. Chi phối cảm giác cho da vú</p>
+                        <p>D. Cấp máu cho các thùy tuyến</p>
+                        <div class="quiz-explanation"><strong>Giải thích:</strong> Dây chằng Cooper là các vách xơ chạy từ mạc sâu ra da, có vai trò như một bộ khung nâng đỡ, giúp duy trì hình dạng và sự săn chắc của vú.</div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="section-bg">
+                <section id="pregnancy" class="container mx-auto px-4">
+                    <h2 class="text-3xl text-teal mb-8 text-center">Những Thay đổi Giải phẫu Kỳ diệu khi Mang thai</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
+                        <div class="card lg:col-span-3"><div class="card-content"><h3 class="text-2xl text-coral mb-4">Sự phát triển của Tử cung</h3><p class="mb-4">Tử cung phát triển vượt bậc trong thai kỳ, từ trọng lượng 50g tăng lên 1000g. Chiều cao đáy tử cung là một chỉ số quan trọng để theo dõi sự phát triển của thai nhi.</p><div class="chart-container mx-auto" style="max-width: 800px; height: 350px;"><canvas id="fundalHeightChart"></canvas></div></div></div>
+                        <div class="card stat-card"><div class="card-content"><h3 class="text-2xl text-coral mb-2">Hội chứng Tụt huyết áp</h3><p class="mb-4">Khi nằm ngửa, tử cung lớn chèn ép tĩnh mạch chủ dưới, cản trở máu về tim. Nằm nghiêng trái giúp giải phóng chèn ép.</p><div class="text-center text-5xl font-bold text-teal">Nghiêng Trái</div></div></div>
+                        <div class="card stat-card"><div class="card-content"><h3 class="text-2xl text-coral mb-2">Hệ Hô hấp & Tiêu hóa</h3><p class="mb-4">Cơ hoành bị đẩy lên cao ~4cm gây khó thở. Dạ dày bị đẩy lên gây ợ nóng. Ruột thừa bị đẩy lên cao, gây khó chẩn đoán.</p><div class="text-center text-5xl font-bold text-teal">↑ 4 cm</div></div></div>
+                        <div class="card stat-card"><div class="card-content"><h3 class="text-2xl text-coral mb-2">Khung chậu & Nội tiết</h3><p class="mb-4">Hormone relaxin làm mềm các khớp mu và khớp cùng-chậu. Progesterone cao làm giãn cơ trơn, gây ứ nước thận sinh lý.</p><div class="text-center text-5xl font-bold text-teal">Relaxin</div></div></div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="text-center mt-16 pt-8 border-t border-gray-300">
+            <p class="text-lg text-gray-700 font-semibold">Dữ liệu được biên soạn bởi <span class="teamdrcat-logo">TEAMDRCAT</span> dựa trên kiến thức chuẩn Y Hà Nội</p>
+        </footer>
+    </div>
+
+    <script>
+        const chartTooltip = { plugins: { tooltip: { callbacks: { title: function(tooltipItems) { const item = tooltipItems[0]; let label = item.chart.data.labels[item.dataIndex]; return Array.isArray(label) ? label.join(' ') : label; } } } } };
+        
+        new Chart(document.getElementById('ovaryFunctionChart').getContext('2d'), { type: 'doughnut', data: { labels: ['Ngoại tiết (Sản sinh noãn)', 'Nội tiết (Bài tiết Hormone)'], datasets: [{ label: 'Chức năng buồng trứng', data: [50, 50], backgroundColor: ['#00A6A6', '#F28F3B'], borderColor: '#ffffff', borderWidth: 4 }] }, options: { ...chartTooltip, responsive: true, maintainAspectRatio: false, plugins: { ...chartTooltip.plugins, legend: { position: 'top' } } } });
+        new Chart(document.getElementById('ectopicPregnancyChart').getContext('2d'), { type: 'bar', data: { labels: ['Đoạn bóng (>80%)', 'Đoạn eo (~12%)', 'Đoạn phễu (~5%)', 'Đoạn kẽ (~2%)'], datasets: [{ label: 'Vị trí chửa ngoài tử cung', data: [80, 12, 5, 2], backgroundColor: ['#F26A4B', '#F28F3B', '#00A6A6', '#772D8B'], borderRadius: 5 }] }, options: { ...chartTooltip, responsive: true, maintainAspectRatio: false, indexAxis: 'y', plugins: { legend: { display: false }, ...chartTooltip.plugins } } });
+        new Chart(document.getElementById('vaginalDrainageChart').getContext('2d'), { type: 'bar', data: { labels: ['1/3 trên & giữa', '1/3 dưới & Âm hộ'], datasets: [{ label: 'Đích di căn', data: [1, 1], backgroundColor: ['#772D8B', '#00A6A6'], categoryPercentage: 0.6, barPercentage: 0.8, borderRadius: 5 }] }, options: { responsive: true, maintainAspectRatio: false, scales: { y: { ticks: { callback: function(value, index, values) { return index === 0 ? 'Hạch chậu' : 'Hạch bẹn nông'; }, font: { size: 14, weight: 'bold' } } }, x: { display: false } }, plugins: { legend: { display: false }, tooltip: { callbacks: { title: (tooltipItems) => { return tooltipItems[0].label; }, label: (tooltipItem) => { return ['Hạch chậu (trong, ngoài, bịt)', 'Hạch bẹn nông'][tooltipItem.dataIndex]; } } } } } });
+        new Chart(document.getElementById('breastLymphChart').getContext('2d'), { type: 'pie', data: { labels: ['Hạch nách (75%)', 'Hạch ngực trong & Khác (25%)'], datasets: [{ label: 'Dẫn lưu bạch huyết vú', data: [75, 25], backgroundColor: ['#F28F3B', '#F26A4B'], borderColor: '#ffffff', borderWidth: 4 }] }, options: { ...chartTooltip, responsive: true, maintainAspectRatio: false, plugins: { ...chartTooltip.plugins, legend: { position: 'top' } } } });
+        new Chart(document.getElementById('fundalHeightChart').getContext('2d'), { type: 'line', data: { labels: ['Tuần 12', 'Tuần 20', 'Tuần 28', 'Tuần 36', 'Tuần 40'], datasets: [{ label: 'Chiều cao đáy tử cung', data: [1, 3, 4, 5, 4.5], borderColor: '#772D8B', backgroundColor: 'rgba(119, 45, 139, 0.1)', fill: true, tension: 0.4, pointBackgroundColor: '#772D8B', pointRadius: 5 }] }, options: { responsive: true, maintainAspectRatio: false, scales: { y: { ticks: { callback: function(value, index, values) { const labels = {1: 'Khớp mu', 3: 'Ngang rốn', 5: 'Mũi ức'}; return labels[value] || ''; } }, min: 0, max: 5.5 } }, ...chartTooltip } });
+    </script>
+</body>
+</html>
